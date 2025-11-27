@@ -128,17 +128,17 @@ export default function ProjectCard({
         <div className="flex-1" />
 
         {/* CTA Button */}
-        {/* CTA Button – YELLOW BACKGROUND */}
+        {/* CTA Button – orange BACKGROUND */}
         <Link to={`/projects/${id}`} className="mt-4 block">
           <Button
             className={`
       group/btn relative w-full overflow-hidden rounded-lg
-      bg-gradient-to-r from-yellow-400 to-yellow-500
+      bg-gradient-to-r from-orange-400 to-orange-500
       px-6 py-5 text-sm font-bold text-gray-900
       shadow-md transition-all duration-300
-      hover:from-yellow-500 hover:to-yellow-600
+      hover:from-orange-500 hover:to-orange-600
       hover:shadow-lg hover:-translate-y-0.5
-      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-yellow-400 focus-visible:ring-offset-2
+      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2
     `}
           >
             <span className="relative z-10">View Details</span>

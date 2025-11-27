@@ -12,14 +12,14 @@ const RefundPolicyPage: React.FC = () => {
       <div className="max-w-3xl mx-auto bg-white rounded-2xl shadow-lg p-8">
         {/* Header */}
         <div className="flex items-center space-x-3 mb-6">
-          <div className="w-12 h-12 bg-yellow-500 rounded-xl flex items-center justify-center">
+          <div className="w-12 h-12 bg-orange-500 rounded-xl flex items-center justify-center">
             <FileText className="w-6 h-6 text-white" />
           </div>
           <h1 className="text-3xl font-bold text-gray-900">Refund Policy</h1>
         </div>
 
         {/* Decorative Icons */}
-        <div className="flex justify-center space-x-6 mb-6 text-yellow-600">
+        <div className="flex justify-center space-x-6 mb-6 text-orange-600">
           <CreditCard className="w-6 h-6" />
           <RefreshCw className="w-6 h-6" />
           <FileText className="w-6 h-6" />
@@ -31,7 +31,7 @@ const RefundPolicyPage: React.FC = () => {
             The Policies Below Apply to Payments Made Via Online Payment Gateway.
           </p>
 
-          <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 rounded-xl shadow-sm">
+          <div className="bg-orange-50 border-l-4 border-orange-400 p-4 rounded-xl shadow-sm">
             <h2 className="font-bold text-gray-900 mb-2">
               Refund for Failed Transaction
             </h2>

@@ -145,14 +145,14 @@ const Homepage = () => {
         <div className="relative z-10 container-professional text-center text-white">
           <div className="max-w-5xl mx-auto">
             <div className="mb-8 animate-slide-in-up" style={{ animationDelay: '0.1s' }}>
-              <Badge className="bg-yellow-600/20 text-yellow-300 border-yellow-600/30 px-4 py-2 text-sm font-medium backdrop-blur-sm">
+              <Badge className="bg-orange-600/20 text-orange-300 border-orange-600/30 px-4 py-2 text-sm font-medium backdrop-blur-sm">
                 Premium Commercial Real Estate Investment
               </Badge>
             </div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-8 leading-tight animate-slide-in-up" style={{ animationDelay: '0.2s' }}>
               Build Wealth with
-              <span className="text-yellow-400 block mt-2">Smart Real Estate Investment</span>
+              <span className="text-orange-400 block mt-2">Smart Real Estate Investment</span>
             </h1>
 
             <p className="text-lg md:text-xl mb-12 text-white/90 leading-relaxed max-w-3xl mx-auto animate-slide-in-up" style={{ animationDelay: '0.3s' }}>
@@ -162,30 +162,30 @@ const Homepage = () => {
 
             <div className="grid md:grid-cols-3 gap-6 mb-12 max-w-4xl mx-auto animate-fade-in-scale" style={{ animationDelay: '0.4s' }}>
               <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6 text-center border border-white/20">
-                <div className="text-2xl font-bold text-yellow-400 mb-2">₹36L</div>
+                <div className="text-2xl font-bold text-orange-400 mb-2">₹36L</div>
                 <div className="text-sm text-white/80 font-medium">Minimum Investment</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6 text-center border border-white/20">
-                <div className="text-2xl font-bold text-yellow-400 mb-2">
+                <div className="text-2xl font-bold text-orange-400 mb-2">
                   Upto 18%<sup>*</sup>
                 </div>
                 <div className="text-sm text-white/80 font-medium">Annual Returns</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6 text-center border border-white/20">
-                <div className="text-2xl font-bold text-yellow-400 mb-2">500+</div>
+                <div className="text-2xl font-bold text-orange-400 mb-2">500+</div>
                 <div className="text-sm text-white/80 font-medium">Happy Investors</div>
               </div>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center animate-slide-in-up" style={{ animationDelay: '0.5s' }}>
               <Link to="/projects">
-                <Button className="bg-yellow-600 hover:bg-yellow-700 text-white px-8 py-4 text-base font-semibold rounded-lg transition-all duration-300 hover:transform hover:scale-105">
+                <Button className="bg-orange-600 hover:bg-orange-700 text-white px-8 py-4 text-base font-semibold rounded-lg transition-all duration-300 hover:transform hover:scale-105">
                   Explore Investment Options
                   <ArrowRight className="ml-2 w-5 h-5" />
                 </Button>
               </Link>
               <Link to="/login">
-                <Button className="border-2 border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-blue-900 px-8 py-4 text-base font-semibold rounded-lg bg-transparent transition-all duration-300 hover:transform hover:scale-105">
+                <Button className="border-2 border-orange-400 text-orange-400 hover:bg-orange-400 hover:text-blue-900 px-8 py-4 text-base font-semibold rounded-lg bg-transparent transition-all duration-300 hover:transform hover:scale-105">
                   <Play className="mr-2 w-5 h-5" />
                   Start Investing Now
                 </Button>
@@ -220,21 +220,21 @@ const Homepage = () => {
                             w-[90%] sm:w-auto mx-auto">
                     {/* Hover gradient layers */}
                     <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                      <div className="absolute inset-0 bg-gradient-to-br from-yellow-50 via-transparent to-yellow-50"></div>
-                      <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-bl from-yellow-100 to-transparent rounded-full transform translate-x-16 -translate-y-16"></div>
-                      <div className="absolute bottom-0 left-0 w-24 h-24 bg-gradient-to-tr from-yellow-100 to-transparent rounded-full transform -translate-x-12 translate-y-12"></div>
+                      <div className="absolute inset-0 bg-gradient-to-br from-orange-50 via-transparent to-orange-50"></div>
+                      <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-bl from-orange-100 to-transparent rounded-full transform translate-x-16 -translate-y-16"></div>
+                      <div className="absolute bottom-0 left-0 w-24 h-24 bg-gradient-to-tr from-orange-100 to-transparent rounded-full transform -translate-x-12 translate-y-12"></div>
                     </div>
 
-                    <div className="absolute top-0 left-1/2 w-0 h-1 bg-gradient-to-r from-yellow-400 via-yellow-500 to-yellow-600 group-hover:w-full group-hover:left-0 transition-all duration-700 ease-out"></div>
+                    <div className="absolute top-0 left-1/2 w-0 h-1 bg-gradient-to-r from-orange-400 via-orange-500 to-orange-600 group-hover:w-full group-hover:left-0 transition-all duration-700 ease-out"></div>
 
                     <div className="relative z-10 flex flex-col items-center text-center flex-1 justify-center space-y-3 sm:space-y-4">
                       {/* Fixed-size icon container */}
-                      <div className="w-14 h-14 sm:w-16 sm:h-16 bg-gradient-to-br from-yellow-100 via-yellow-50 to-white rounded-2xl flex items-center justify-center mx-auto transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 shadow-md">
-                        <Icon className="w-7 h-7 sm:w-8 sm:h-8 text-yellow-600 group-hover:text-yellow-700 transition-colors duration-300" />
+                      <div className="w-14 h-14 sm:w-16 sm:h-16 bg-gradient-to-br from-orange-100 via-orange-50 to-white rounded-2xl flex items-center justify-center mx-auto transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 shadow-md">
+                        <Icon className="w-7 h-7 sm:w-8 sm:h-8 text-orange-600 group-hover:text-orange-700 transition-colors duration-300" />
                       </div>
 
                       {/* Number */}
-                      <div className="text-2xl sm:text-3xl md:text-4xl font-bold bg-gradient-to-r from-gray-800 via-gray-900 to-black bg-clip-text text-transparent group-hover:from-yellow-600 group-hover:via-yellow-700 group-hover:to-yellow-800 transition-all duration-500">
+                      <div className="text-2xl sm:text-3xl md:text-4xl font-bold bg-gradient-to-r from-gray-800 via-gray-900 to-black bg-clip-text text-transparent group-hover:from-orange-600 group-hover:via-orange-700 group-hover:to-orange-800 transition-all duration-500">
                         {stat.number}
                       </div>
 
@@ -244,10 +244,10 @@ const Homepage = () => {
                       </div>
                     </div>
 
-                    <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-yellow-200 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-orange-200 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                   </div>
 
-                  <div className="absolute inset-0 rounded-3xl shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-md bg-gradient-to-br from-yellow-100 to-yellow-200"></div>
+                  <div className="absolute inset-0 rounded-3xl shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-md bg-gradient-to-br from-orange-100 to-orange-200"></div>
                 </div>
               );
             })}
@@ -260,7 +260,7 @@ const Homepage = () => {
         <div className="container-professional">
           <div className="text-center mb-16 animate-fade-in-scale">
             <h2 className="text-3xl md:text-4xl font-bold mb-6 text-gray-900">
-              Featured <span className="text-yellow-600">Projects</span>
+              Featured <span className="text-orange-600">Projects</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
               Discover our premium commercial properties offering exceptional investment opportunities
@@ -284,7 +284,7 @@ const Homepage = () => {
 
           <div className="text-center mt-16 animate-slide-in-up" style={{ animationDelay: '0.6s' }}>
             <Link to="/projects">
-              <Button className="border-2 border-yellow-600 text-yellow-600 hover:bg-yellow-600 hover:text-white px-10 py-4 text-lg bg-transparent transition-all duration-300 hover:transform hover:scale-105">
+              <Button className="border-2 border-orange-600 text-orange-600 hover:bg-orange-600 hover:text-white px-10 py-4 text-lg bg-transparent transition-all duration-300 hover:transform hover:scale-105">
                 Explore Investment Opurtunities
                 <ArrowRight className="ml-3 w-5 h-5" />
               </Button>
@@ -298,11 +298,11 @@ const Homepage = () => {
         <div className="container-professional">
           <div className="text-center mb-16 animate-fade-in-scale">
             <h2 className="text-3xl md:text-4xl font-bold mb-6 text-gray-900">
-              Start <span className="text-yellow-600">Investment</span> for a Stable Life
+              Start <span className="text-orange-600">Investment</span> for a Stable Life
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
               Transform your financial future with strategic real estate investment. Here is how{" "}
-              <span className="font-semibold text-yellow-600">Kapil Business Park</span> becomes your pathway to financial freedom and peace of mind.
+              <span className="font-semibold text-orange-600">Kapil Business Park</span> becomes your pathway to financial freedom and peace of mind.
             </p>
           </div>
 
@@ -311,12 +311,12 @@ const Homepage = () => {
           <div className="grid md:grid-cols-3 gap-8">
             {benefits.map((benefit, index) => (
               <Card key={index} className="group relative bg-white shadow-md border rounded-xl animate-slide-in-up hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden" style={{ animationDelay: `${index * 150}ms` }}>
-                <div className="absolute top-0 left-1/2 w-0 h-1 bg-gradient-to-r from-yellow-400 to-yellow-600 group-hover:w-full group-hover:left-0 transition-all duration-500 ease-out"></div>
+                <div className="absolute top-0 left-1/2 w-0 h-1 bg-gradient-to-r from-orange-400 to-orange-600 group-hover:w-full group-hover:left-0 transition-all duration-500 ease-out"></div>
                 <CardContent className="p-8 text-center">
-                  <div className="w-16 h-16 bg-yellow-100 rounded-2xl flex items-center justify-center mx-auto mb-6 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6">
-                    <benefit.icon className="w-8 h-8 text-yellow-600 group-hover:text-yellow-700" />
+                  <div className="w-16 h-16 bg-orange-100 rounded-2xl flex items-center justify-center mx-auto mb-6 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6">
+                    <benefit.icon className="w-8 h-8 text-orange-600 group-hover:text-orange-700" />
                   </div>
-                  <h3 className="text-xl font-bold mb-4 text-gray-900 group-hover:text-yellow-600 transition-colors duration-300">{benefit.title}</h3>
+                  <h3 className="text-xl font-bold mb-4 text-gray-900 group-hover:text-orange-600 transition-colors duration-300">{benefit.title}</h3>
                   <p className="text-gray-600 leading-relaxed">{benefit.description}</p>
                 </CardContent>
               </Card>
@@ -330,7 +330,7 @@ const Homepage = () => {
         <div className="container-professional">
           <div className="text-center mb-16 animate-fade-in-scale">
             <h2 className="text-3xl md:text-4xl font-bold mb-6 text-gray-900">
-              What Our <span className="text-yellow-600">Investors</span> Say
+              What Our <span className="text-orange-600">Investors</span> Say
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
               Hear from successful investors who have achieved financial security through strategic real estate investment with us.
@@ -340,11 +340,11 @@ const Homepage = () => {
           <div className="grid md:grid-cols-3 gap-10">
             {testimonials.map((testimonial, index) => (
               <Card key={index} className="group relative bg-white shadow-md border rounded-xl animate-slide-in-up hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden" style={{ animationDelay: `${index * 200}ms` }}>
-                <div className="absolute top-0 left-1/2 w-0 h-1 bg-gradient-to-r from-yellow-400 to-yellow-600 group-hover:w-full group-hover:left-0 transition-all duration-500 ease-out"></div>
+                <div className="absolute top-0 left-1/2 w-0 h-1 bg-gradient-to-r from-orange-400 to-orange-600 group-hover:w-full group-hover:left-0 transition-all duration-500 ease-out"></div>
                 <CardContent className="p-8">
                   <div className="flex items-center mb-6">
-                    <div className="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center mr-4 transition-transform duration-300 hover:scale-110">
-                      <span className="text-yellow-600 font-semibold text-sm">{testimonial.image}</span>
+                    <div className="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mr-4 transition-transform duration-300 hover:scale-110">
+                      <span className="text-orange-600 font-semibold text-sm">{testimonial.image}</span>
                     </div>
                     <div>
                       <div className="font-bold text-gray-900">{testimonial.name}</div>
@@ -353,7 +353,7 @@ const Homepage = () => {
                   </div>
                   <div className="flex mb-4">
                     {[...Array(testimonial.rating)].map((_, i) => (
-                      <Star key={i} className="w-4 h-4 fill-current text-yellow-500" />
+                      <Star key={i} className="w-4 h-4 fill-current text-orange-500" />
                     ))}
                   </div>
                   <p className="text-gray-600 leading-relaxed italic">"{testimonial.content}"</p>
@@ -374,7 +374,7 @@ const Homepage = () => {
             <div className="mb-10">
               <h2 className="text-3xl md:text-4xl font-bold mb-6 text-gray-900">
                 Why Ramya Constructions is Your{" "}
-                <span className="text-yellow-600">Passport to Prosperity</span>
+                <span className="text-orange-600">Passport to Prosperity</span>
               </h2>
               <p className="text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto">
                 A perfect combination of affordability, transparency, and professional
@@ -389,7 +389,7 @@ const Homepage = () => {
                   icon: TrendingUp,
                   title: "Unmatched Affordability",
                   desc: "Starting at just ₹36 lakhs, we’ve made premium commercial real estate accessible to smart investors. Experience wealth creation that’s both affordable and exceptionally rewarding.",
-                  color: "yellow",
+                  color: "orange",
                 },
                 {
                   icon: ShieldCheck,
@@ -401,7 +401,7 @@ const Homepage = () => {
                   icon: Briefcase,
                   title: "Professional Management",
                   desc: "You own the asset, and we assist in handling everything else. Our expert facility management team ensures your investment generates returns while you focus on what matters most.",
-                  color: "yellow",
+                  color: "orange",
                 },
               ].map((item, index) => (
                 <div
@@ -410,18 +410,18 @@ const Homepage = () => {
                   style={{ animationDelay: `${index * 150}ms` }}
                 >
                   <div
-                    className={`absolute top-0 left-1/2 w-0 h-1 ${item.color === "yellow"
-                      ? "bg-gradient-to-r from-yellow-400 to-yellow-600"
+                    className={`absolute top-0 left-1/2 w-0 h-1 ${item.color === "orange"
+                      ? "bg-gradient-to-r from-orange-400 to-orange-600"
                       : "bg-gradient-to-r from-blue-400 to-blue-600"
                       } group-hover:w-full group-hover:left-0 transition-all duration-500 ease-out`}
                   ></div>
 
                   <div
-                    className={`w-12 h-12 ${item.color === "yellow" ? "bg-yellow-100" : "bg-blue-100"
+                    className={`w-12 h-12 ${item.color === "orange" ? "bg-orange-100" : "bg-blue-100"
                       } rounded-xl flex items-center justify-center mx-auto mb-3 transition-transform duration-300 hover:scale-110`}
                   >
                     <item.icon
-                      className={`w-6 h-6 ${item.color === "yellow" ? "text-yellow-600" : "text-blue-900"
+                      className={`w-6 h-6 ${item.color === "orange" ? "text-orange-600" : "text-blue-900"
                         }`}
                     />
                   </div>
@@ -441,13 +441,13 @@ const Homepage = () => {
               style={{ animationDelay: "0.4s" }}
             >
               <Link to="/login">
-                <Button className="bg-yellow-600 hover:bg-yellow-700 text-white px-8 py-4 text-base font-semibold rounded-lg transition-all duration-300 hover:transform hover:scale-105">
+                <Button className="bg-orange-600 hover:bg-orange-700 text-white px-8 py-4 text-base font-semibold rounded-lg transition-all duration-300 hover:transform hover:scale-105">
                   Start Your Investment Journey
                   <ArrowRight className="ml-2 w-5 h-5" />
                 </Button>
               </Link>
               <Link to="/contact">
-                <Button className="border-2 border-yellow-600 text-yellow-600 hover:bg-yellow-600 hover:text-white px-8 py-4 text-base font-semibold rounded-lg bg-transparent transition-all duration-300 hover:transform hover:scale-105">
+                <Button className="border-2 border-orange-600 text-orange-600 hover:bg-orange-600 hover:text-white px-8 py-4 text-base font-semibold rounded-lg bg-transparent transition-all duration-300 hover:transform hover:scale-105">
                   Schedule a Consultation
                   <Phone className="ml-2 w-4 h-4" />
                 </Button>

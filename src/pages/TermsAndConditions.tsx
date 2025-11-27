@@ -24,8 +24,8 @@ const TermsAndConditionsPage = () => {
               <p className="text-gray-700 mb-4">
                 If you continue to browse and use this website (<strong>www.ramyaconstructions.com</strong>) and engage with our services, you are agreeing to comply with and be bound by the following terms and conditions of use, which together with our privacy policy govern Ramya Constructions' relationship with you in relation to this website and our commercial real estate services.
               </p>
-              <div className="bg-yellow-50 border-l-4 border-yellow-500 p-4 my-4">
-                <p className="text-yellow-800 font-semibold">
+              <div className="bg-orange-50 border-l-4 border-orange-500 p-4 my-4">
+                <p className="text-orange-800 font-semibold">
                   IF YOU DISAGREE WITH ANY PART OF THESE TERMS AND CONDITIONS, PLEASE DO NOT USE OUR WEBSITE OR SERVICES.
                 </p>
               </div>

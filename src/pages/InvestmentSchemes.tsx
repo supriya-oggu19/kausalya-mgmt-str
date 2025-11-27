@@ -125,7 +125,7 @@ const InvestmentSchemes: React.FC<InvestmentSchemesProps> = ({
   const getSchemeTypeColor = (type: SchemeType) => {
     switch (type) {
       case SchemeType.SINGLE_PAYMENT:
-        return 'bg-gradient-to-r from-yellow-500 to-yellow-600 text-white';
+        return 'bg-gradient-to-r from-orange-500 to-orange-600 text-white';
       case SchemeType.INSTALLMENT:
         return 'bg-gradient-to-r from-emerald-500 to-emerald-600 text-white';
       default:
@@ -165,7 +165,7 @@ const InvestmentSchemes: React.FC<InvestmentSchemesProps> = ({
       <div className="min-h-screen bg-background">
         <Navigation />
         <div className="flex flex-col items-center justify-center min-h-screen pt-20 px-4">
-          <Loader2 className="w-12 h-12 animate-spin text-yellow-500 mb-4" />
+          <Loader2 className="w-12 h-12 animate-spin text-orange-500 mb-4" />
           <p className="text-lg font-semibold text-foreground">
             Loading Investment Schemes
           </p>
@@ -207,7 +207,7 @@ const InvestmentSchemes: React.FC<InvestmentSchemesProps> = ({
       <Navigation />
 
       {/* ---------- HERO ---------- */}
-      <header className="bg-gradient-to-r from-yellow-500 via-yellow-600 to-yellow-700 text-white py-12 px-4 mt-16 sm:py-16">
+      <header className="bg-gradient-to-r from-orange-500 via-orange-600 to-orange-700 text-white py-12 px-4 mt-16 sm:py-16">
         <div className="max-w-7xl mx-auto text-center space-y-4">
           <Badge className="bg-white/20 text-white border-white/30 px-3 py-1 text-xs sm:text-sm">
             {displayProjectName}
@@ -215,7 +215,7 @@ const InvestmentSchemes: React.FC<InvestmentSchemesProps> = ({
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">
             Investment Schemes
           </h1>
-          <p className="text-base sm:text-lg md:text-xl text-yellow-100 max-w-2xl mx-auto">
+          <p className="text-base sm:text-lg md:text-xl text-orange-100 max-w-2xl mx-auto">
             Discover exclusive investment opportunities tailored for your
             financial goals
           </p>
@@ -234,8 +234,8 @@ const InvestmentSchemes: React.FC<InvestmentSchemesProps> = ({
                     <p className="text-xs sm:text-sm font-medium text-muted-foreground">Total Schemes</p>
                     <p className="text-2xl sm:text-3xl font-bold text-foreground mt-1">{totalSchemes}</p>
                   </div>
-                  <div className="h-10 w-10 sm:h-12 sm:w-12 bg-yellow-500/20 rounded-full flex items-center justify-center">
-                    <TrendingUp className="w-5 h-5 sm:w-6 sm:h-6 text-yellow-500" />
+                  <div className="h-10 w-10 sm:h-12 sm:w-12 bg-orange-500/20 rounded-full flex items-center justify-center">
+                    <TrendingUp className="w-5 h-5 sm:w-6 sm:h-6 text-orange-500" />
                   </div>
                 </div>
               </CardContent>
@@ -266,8 +266,8 @@ const InvestmentSchemes: React.FC<InvestmentSchemesProps> = ({
 
         {/* Schemes Grid */}
         {totalSchemes === 0 ? (
-          <Alert className="max-w-2xl mx-auto border-yellow-500/30 bg-yellow-500/10">
-            <AlertCircle className="h-5 w-5 text-yellow-500" />
+          <Alert className="max-w-2xl mx-auto border-orange-500/30 bg-orange-500/10">
+            <AlertCircle className="h-5 w-5 text-orange-500" />
             <AlertDescription className="ml-2">
               <p className="font-semibold text-foreground mb-1">
                 No Schemes Available
@@ -283,7 +283,7 @@ const InvestmentSchemes: React.FC<InvestmentSchemesProps> = ({
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6">
               {currentSchemes.map((scheme) => (
                 <Card key={scheme.id} className="border-border shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 bg-card overflow-hidden">
-                  <div className="h-1 bg-gradient-to-r from-yellow-500 via-yellow-600 to-yellow-700" />
+                  <div className="h-1 bg-gradient-to-r from-orange-500 via-orange-600 to-orange-700" />
 
                   <CardHeader className="pb-2 sm:pb-3">
                     <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
@@ -411,7 +411,7 @@ const InvestmentSchemes: React.FC<InvestmentSchemesProps> = ({
                     {/* Invest Button */}
                     <Button
                       onClick={() => handleInvestNow(scheme.id)}
-                      className="w-full bg-gradient-to-r from-yellow-500 to-yellow-600 hover:from-yellow-500/90 hover:to-yellow-600/90 text-white font-semibold py-4 sm:py-5 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 group"
+                      className="w-full bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-500/90 hover:to-orange-600/90 text-white font-semibold py-4 sm:py-5 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 group"
                     >
                       Invest Now
                       <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
@@ -447,8 +447,8 @@ const InvestmentSchemes: React.FC<InvestmentSchemesProps> = ({
                               handlePageChange(page);
                             }}
                             className={`px-3 py-2 text-sm sm:text-base rounded-md transition-colors ${currentPage === page
-                              ? 'bg-gradient-to-r from-yellow-500 to-yellow-600 text-white font-semibold shadow-md'
-                              : 'bg-white text-gray-700 border border-gray-200 hover:bg-yellow-50'
+                              ? 'bg-gradient-to-r from-orange-500 to-orange-600 text-white font-semibold shadow-md'
+                              : 'bg-white text-gray-700 border border-gray-200 hover:bg-orange-50'
                               }`}
                           >
                             {page}

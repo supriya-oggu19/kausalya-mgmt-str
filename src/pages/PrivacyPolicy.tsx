@@ -31,8 +31,11 @@ const PrivacyPolicyPage = () => {
                   visit our website (www.ramyaconstructions.com) and when you engage with our services for commercial 
                   real estate development and sales.
                 </p>
-                <div className="bg-yellow-50 border-l-4 border-yellow-500 p-4 my-4">
-                  <p className="text-yellow-800 font-semibold">
+                <div className="bg-orange
+-50 border-l-4 border-orange
+-500 p-4 my-4">
+                  <p className="text-orange
+-800 font-semibold">
                     IF YOU DO NOT AGREE WITH THE TERMS OF THIS PRIVACY POLICY, PLEASE DO NOT ACCESS OR USE OUR WEBSITE OR SERVICES.
                   </p>
                 </div>
@@ -181,8 +184,11 @@ const PrivacyPolicyPage = () => {
                   </ul>
                 </div>
 
-                <div className="bg-yellow-50 border-l-4 border-yellow-500 p-4">
-                  <p className="text-yellow-800">
+                <div className="bg-orange
+-50 border-l-4 border-orange
+-500 p-4">
+                  <p className="text-orange
+-800">
                     We are not responsible for the actions of third parties with whom you share personal or sensitive data, 
                     and we have no authority to manage or control third-party solicitations.
                   </p>
@@ -348,13 +354,18 @@ const PrivacyPolicyPage = () => {
                   </ul>
                 </div>
 
-                <div className="bg-yellow-50 border-l-4 border-yellow-500 p-4">
-                  <h4 className="font-semibold text-yellow-800 mb-2">Override of DND/NDNC</h4>
-                  <p className="text-yellow-800">
+                <div className="bg-orange
+-50 border-l-4 border-orange
+-500 p-4">
+                  <h4 className="font-semibold text-orange
+-800 mb-2">Override of DND/NDNC</h4>
+                  <p className="text-orange
+-800">
                     In case you have submitted your personal information and contact details, we reserve the right to call, 
                     SMS, email, or WhatsApp you about our products and offers, even if your number has DND activated on it.
                   </p>
-                  <p className="text-yellow-800 mt-2 font-semibold">
+                  <p className="text-orange
+-800 mt-2 font-semibold">
                     By providing your contact information, you authorize Ramya Constructions and its representatives to 
                     contact you via email, SMS, call, or WhatsApp, which overrides DND/NDNC Registration.
                   </p>

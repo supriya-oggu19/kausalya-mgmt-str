@@ -170,12 +170,12 @@ export default function PaymentResult(): JSX.Element {
 
       case "PENDING":
         return {
-          icon: <Clock className="text-yellow-500 w-16 h-16" />,
+          icon: <Clock className="text-orange-500 w-16 h-16" />,
           title: "Payment Pending",
           message: "Your payment is being processed. Please wait a moment.",
-          bgColor: "bg-yellow-50",
-          borderColor: "border-yellow-200",
-          textColor: "text-yellow-800"
+          bgColor: "bg-orange-50",
+          borderColor: "border-orange-200",
+          textColor: "text-orange-800"
         };
 
       case "USER_DROPPED":
@@ -668,7 +668,7 @@ const DetailItem: React.FC<DetailItemProps> = ({ label, value, onCopy, copied, s
     const statusUpper = status.toUpperCase();
     if (statusUpper === "PAID" || statusUpper === "SUCCESS") return "text-green-600 bg-green-50";
     if (statusUpper === "FAILED" || statusUpper === "CANCELLED") return "text-red-600 bg-red-50";
-    return "text-yellow-600 bg-yellow-50";
+    return "text-orange-600 bg-orange-50";
   };
 
   return (
