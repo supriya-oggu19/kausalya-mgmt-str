@@ -46,7 +46,7 @@ const Navigation = () => {
   }, []);
 
   const publicNavItems = [
-    { name: "Home", href: "/", icon: Home },
+    { name: "Homeee", href: "/", icon: Home },
     { name: "Projects", href: "/projects", icon: Building2 },
     { name: "About", href: "/about", icon: Info },
     { name: "Agents", href: "/agents", icon: Users },
